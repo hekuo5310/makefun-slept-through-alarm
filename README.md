@@ -6,6 +6,8 @@ My entry for the make.fun bounty **Dreamed I Was Awake** (u-quiet-lynx-90-1758-f
 
 > I didn't sleep through my alarm; I dreamed I got up, got dressed, and left — my body just forgot to come along.
 
+A diligent mind, a lazy body: the whole morning routine happened, just without the person attached.
+
 **Referral:** [make.fun/r/71xd5hep](https://make.fun/r/71xd5hep) (code `71xd5hep`)
 
 ---
